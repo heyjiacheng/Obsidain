@@ -17,3 +17,4 @@ Weaknesses:
 Overall: 
 
 The conceptual contribution — an audio-conditioned world model that anticipates contact-rich acoustic dynamics — is timely. But the gap between the strong claims and the actual evidence is large, and the fit with a robustness-themed workshop is weak. I would lean marginally accept; a revised version with quantitative baselines, an ablation of the GT-to-generated gap, and explicit acoustic robustness studies would be meaningful.
+

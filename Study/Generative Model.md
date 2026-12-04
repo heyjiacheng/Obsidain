@@ -5,7 +5,7 @@
 The task of generating objects that are represented as vectors $z \in R^d$ as images, videos, and molecular structures.
 
 >[!idea]
->Generating an object z is modeled as sampling form the data distribution $z ~ p_{data}$
+>Generating an object z is modeled as sampling from the data distribution $z ~ p_{data}$
 
 There are different photos to represent a dog, the probability distribution to generate a dog is $p_{data}$.
 
@@ -23,4 +23,32 @@ Guided generation assumes that we condition the distribution on a label y and we
 
 # Flow Model
 
+
+A solution to an ODE is defined by a trajectory (function)  $X : [0,1] \mapsto \mathbb{R}^d$
+that map time t to some location in space $\mathbb{R}^d$
+
+A vector field $u: \mathbb{R}^d \times [0, 1] \mapsto \mathbb{R}^d$
 for every time t and location x we get a vector $u_t(x) \in R^d$ specifying a velocity in space
+
+For an initial condition $X_0=x_0$, a trajectory of the ODE is recovered via $X_t = \psi_t(X_0)$
+
+**flows exist and are unique solutions to ODEs**
+
+Use **Euler method** to update $X_{t+h}=X_{t}+hu_t(X_t)$
+
+We can construct a **neural network vector field** $u^{\theta}_t$ 
+
+A flow model is:
+$$
+\begin{align}
+X_0 &\sim p_{\text{init}} \\
+\frac{\mathrm{d}}{\mathrm{d}t} X_t &= u_t^{\theta}(X_t)
+\end{align}
+$$
+
+Our goal is to make endpoint $X_1 \sim p_{\text{data}} \quad \Leftrightarrow \quad \psi_1^{\theta}(X_0) \sim p_{\text{data}}$
+
+Now amend the last equation to make it stochastic:
+$$
+X_{t+h} = X_t + \underbrace{h\,u_t(X_t)}_{\text{deterministic}} + \sigma_t \underbrace{\left(W_{t+h} - W_t\right)}_{\text{stochastic}} + \underbrace{h\,R_t(h)}_{\text{error term}}
+$$

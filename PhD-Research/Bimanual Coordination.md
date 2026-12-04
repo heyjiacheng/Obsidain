@@ -1,0 +1,29 @@
+- **Goal:** Enhance the capability of bimanual coordination
+- **DDL:** 2027.01.15
+- **Current:** make sure current manipulation policy fail because of bimanual coordination
+- **Problem:** Not sure choose which way, "learning from in-distribution of manipulation policy" or "learning from roll out of manipulation policy"
+- **Next Step:** None
+
+
+test handover
+make architecture
+build new task, take off bottle cap
+
+training:
+make a trigger on vr controller to start bimanual coordination.
+make variation on one arm, and force one arm to condition on that variation.
+
+use RTC to let left arm plan attend on right arm plan.
+train on robodojo.
+
+simplify problem, check coordinate from first frame
+
+
+psi-0这个vla工作，我现在想要分别输出左右手臂的action chunk，因为我想要两只手臂有不同长度的action chunk size, 背后的需求是，一只手在做任务时要协调另一只手，研究问题：  
+如何让双臂 VLA ，每只手单独规划输出动作，同时利用另一只手正在执行的计划保持协调？  
+研究 idea：  
+分别生成动作：共享同一个 VLM，分别输出左右臂的 action chunk。分别决定重规划时刻：每只手自适应决定执行多少步后重新规划，允许左右臂的更新频率不同。根据另一只手的计划生成动作：重新规划时，同时读取当前观测和另一只手尚未执行完的动作计划，生成与其配合的新动作。例如：左手拿瓶子，就执行较长的 action chunk；右手拧瓶盖，更频繁地重新规划（较短的action chunk），并根据左手接下来的动作调整自己的动作。
+
+我的方案可以概括为 **cross-arm RTC**：右手重规划时，把左手还没执行完的 chunk 当作已经固定的条件，在这个条件下生成右手的新 chunk。
+
+three points tracking? or joints?

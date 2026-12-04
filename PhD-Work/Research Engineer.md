@@ -4,7 +4,7 @@ Maria Sebastião:
 mariacarolsebastiao@gmail.com
 
 setup simulation in pc
-collect three task for real robot
+create a fair benchmark to compare humanoid policy
 
 Under Yuchong's project. More into engineering work.
 

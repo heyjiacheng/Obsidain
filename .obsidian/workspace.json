@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8b387768dfc39fe6",
+        "id": "6fddfedfa2a1abe7",
         "type": "tabs",
         "children": [
           {
-            "id": "4d6cf45ec8685228",
+            "id": "f8b1c73f2e92ac69",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Study/Generative Model.md",
+                "file": "PhD-Research/Mobile Manipulation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Generative Model"
+              "title": "Mobile Manipulation"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -199,44 +201,44 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "4d6cf45ec8685228",
+  "active": "f8b1c73f2e92ac69",
   "lastOpenFiles": [
-    "PhD-Research/Papers/VLK.md",
-    "PhD-Research/Templates/paper_template.md",
-    "PhD-Research/Papers/VLKHumanoidLocoManipulation.md.tmp.10945.98902c9ec377",
-    "PhD-Research/Papers/ACT.md",
-    "PhD-Research/Papers/DDPM.md",
-    "PhD-Research/Papers/MotionWAM.md",
+    "PhD-Research/Bimanual Coordination.md",
+    "PhD-Research/Mobile Manipulation.md",
+    "PhD-Research/Knowledge Graph.md",
     "PhD-Research/Paper-to-read.md",
-    "PhD-Research/Task to do.md",
+    "PhD-Research/Two important problems.md",
+    "PhD-Work/Review Paper.md",
     "PhD-Work/Research Engineer.md",
-    "PhD-Research/Papers/Pi0.5.md",
-    "PhD-Research/Papers/Pi0.md",
-    "PhD-Research/Ideas/Sense of distance.md",
-    "PhD-Research/Papers/ZeroWBC.md",
-    "PhD-Research/Ideas/FlowMatching for SONIC.md",
-    "PhD-Research/Papers/ZeroWBC.md.tmp.46025.13bfb9a2963c",
-    "PhD-Research/Ideas/moving action space.md",
-    "PhD-Research/Papers/LeWorldModel.md",
-    "PhD-Research/Papers/LAPA.md",
-    "PhD-Research/Papers/OmniRetarget.md",
+    "Life/Daily/2026-06-30.md",
     "Life/Daily/2026-07-08.md",
-    "PhD-Research/Papers/Diffusion Policy.md",
-    "PhD-Research/Papers/Sugar.md",
-    "Study/Generative Model.md",
-    "PhD-Research/Code/DP (RoboTwin).md",
-    "PhD-Research/Papers/OpenHLM.md",
-    "PhD-Research/Papers/3D Diffusion Policy.md",
+    "Life/酒吧计划.md",
     "Life/住房.md",
     "Life/减压.md",
+    "PhD-Research/Templates/paper_template.md",
+    "PhD-Research/Templates/project_template.md",
+    "PhD-Research/Templates/claude prompt.md",
+    "PhD-Research/Code/PI0 (RoboTwin) 可解释性  人形要解决的问题  做PPT.md",
+    "PhD-Research/Code/LeWM.md",
+    "PhD-Research/Code/DP (RoboTwin).md",
+    "PhD-Research/Code/ACT (RoboTwin).md",
+    "PhD-Research/Concepts/Backbone.md",
+    "PhD-Research/Papers/mobile-policy/MoManipVLA.md",
+    "PhD-Research/Papers/mobile-policy/UniLMNav.md",
+    "Untitled.md",
+    "PhD-Research/Papers/MoManipVLA.md",
+    "PhD-Research/Task to do.md",
+    "PhD-Research/wam knowledge graph.md",
+    "PhD-Research/Papers/mobile-policy",
+    "Study/Course",
+    "PhD-Research/Papers/LatentBridge.md.tmp.29788.30f45e5254ae",
+    "PhD-Research/Papers/VLKHumanoidLocoManipulation.md.tmp.10945.98902c9ec377",
+    "PhD-Research/Papers/ZeroWBC.md.tmp.46025.13bfb9a2963c",
     "Life/Daily",
     "Papers.base",
     "PhD-Work",
     "PhD-Research/Papers/DySta.md.tmp.67005.bb45f922abc6",
     "PhD-Research/Papers/DySta.md.tmp.67005.02a792d58374",
-    "PhD-Research/Papers/Survey",
-    "PhD-Research/Papers/for_RE",
-    "Study",
     "Pasted image 20260422215330.png",
     "Images/Pasted image 20260321182449.png",
     "Images/Pasted image 20260322202924.png",
