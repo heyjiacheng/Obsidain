@@ -9,6 +9,7 @@
   "hideStatusBar": "focused",
   "showTerminalTabPrefix": false,
   "tabStatus": "animated",
+  "showProgramIcon": true,
   "interceptKeysWhenFocused": true,
   "interceptLogging": true,
   "keymappings": [
@@ -153,6 +154,7 @@
       "shift": false
     }
   ],
+  "keymappingDefaultsVersion": 1,
   "language": "",
   "macOSOptionKeyPassthrough": true,
   "rightClickAction": "copyPaste",
@@ -320,6 +322,5 @@
   "defaultProfile": "darwinIntegratedDefault",
   "terminalOptions": {
     "documentOverride": null
-  },
-  "keymappingDefaultsVersion": 1
+  }
 }

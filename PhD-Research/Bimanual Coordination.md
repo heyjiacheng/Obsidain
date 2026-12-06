@@ -1,8 +1,18 @@
 - **Goal:** Enhance the capability of bimanual coordination
 - **DDL:** 2027.01.15
 - **Current:** make sure current manipulation policy fail because of bimanual coordination
-- **Problem:** Not sure choose which way, "learning from in-distribution of manipulation policy" or "learning from roll out of manipulation policy"
+- **Problem:** Haven't confirm coordination fail because of temporal coordination or spatial coordination.
 - **Next Step:** None
+
+### Experiment
+- Spatial Coordination
+	When manually moves one arm, another arm doesn't move along with the first srm.
+
+
+# Log
+
+Using RoboTwin, Diffusion Policy, on Place Bread Skillet bimanual task.
+
 
 
 test handover
