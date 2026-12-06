@@ -4,24 +4,80 @@
     "type": "split",
     "children": [
       {
-        "id": "6fddfedfa2a1abe7",
-        "type": "tabs",
+        "id": "2ac8da1c60a62035",
+        "type": "split",
         "children": [
           {
-            "id": "f8b1c73f2e92ac69",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PhD-Research/Mobile Manipulation (Shortcut).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mobile Manipulation (Shortcut)"
-            }
+            "id": "6fddfedfa2a1abe7",
+            "type": "tabs",
+            "dimension": 32.40963855421687,
+            "children": [
+              {
+                "id": "f8b1c73f2e92ac69",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              }
+            ]
+          },
+          {
+            "id": "5c4c5b03ccd4623e",
+            "type": "tabs",
+            "dimension": 67.59036144578313,
+            "children": [
+              {
+                "id": "fd45e47ca7372870",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "/Users/jiadengxu/Library/CloudStorage/GoogleDrive-xujiacheng1016@gmail.com/My Drive/Obsidian/cheng",
+                      "focus": false,
+                      "profile": {
+                        "args": [
+                          "--login"
+                        ],
+                        "environment": [],
+                        "executable": "/bin/zsh",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "darwin": true
+                        },
+                        "pythonExecutable": "python3",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "darwinIntegratedDefault",
+                      "serial": null,
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-app-claude",
+                  "title": "Obsidain repo AI website access"
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -201,14 +257,16 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "f8b1c73f2e92ac69",
+  "active": "fd45e47ca7372870",
   "lastOpenFiles": [
-    "PhD-Research/Mobile Manipulation.md",
-    "PhD-Research/Mobile Manipulation (Shortcut).md",
-    "PhD-Research/Bimanual Coordination.md",
-    "PhD-Research/Knowledge Graph.md",
+    "PhD-Research/Papers/Readme.md",
     "PhD-Research/Paper-to-read.md",
+    "PhD-Research/Papers",
     "PhD-Research/Two important problems.md",
+    "PhD-Research/Mobile Manipulation (Shortcut).md",
+    "PhD-Research/Mobile Manipulation.md",
+    "PhD-Research/Knowledge Graph.md",
+    "PhD-Research/Bimanual Coordination.md",
     "PhD-Work/Review Paper.md",
     "PhD-Work/Research Engineer.md",
     "Life/Daily/2026-06-30.md",
@@ -228,7 +286,6 @@
     "PhD-Research/Papers/mobile-policy/UniLMNav.md",
     "Untitled.md",
     "PhD-Research/Papers/MoManipVLA.md",
-    "PhD-Research/Task to do.md",
     "PhD-Research/Papers/mobile-policy",
     "Study/Course",
     "PhD-Research/Papers/LatentBridge.md.tmp.29788.30f45e5254ae",
@@ -238,7 +295,6 @@
     "Papers.base",
     "PhD-Work",
     "PhD-Research/Papers/DySta.md.tmp.67005.bb45f922abc6",
-    "PhD-Research/Papers/DySta.md.tmp.67005.02a792d58374",
     "Pasted image 20260422215330.png",
     "Images/Pasted image 20260321182449.png",
     "Images/Pasted image 20260322202924.png",
