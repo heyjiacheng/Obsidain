@@ -11,6 +11,10 @@
 
 # Log
 
+
+delete distractor.
+
+
 Using RoboTwin, Diffusion Policy, on Place Bread Skillet bimanual task.
 
 
