@@ -1,7 +1,7 @@
 
 - **Goal:** Navigate to handoff to manipulation policy
 - **DDL:** 2027.03.01
-- **Current:** Write introduction and relative work
+- **Current:** Write introduction and relative work, update Lak RL work on roll out.
 - **Problem:** Not sure choose which way, "learning from in-distribution of manipulation policy" or "learning from roll out of manipulation policy"
 - **Next Step:** None
 
