@@ -17,8 +17,14 @@
 ![[446dddffbc44845c3fb91b35edca5bc0.jpg]]
 
 
-1. 
+Using architecture that equavalent to BiCAT, but on action expert (DP).
 
+#### BiCAT tokenizer
+- pre-train action expert on action only data, then fine-tune on normal data (mixture of video and action)
+	- split token only
+	- held plan
+	- two step denoise (left arm denoise to $\tau$, then right arm to $\tau$. optin )
+- add MLP after action expert that only absorb action data.
 
 
 delete distractor.
