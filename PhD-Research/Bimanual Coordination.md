@@ -19,11 +19,11 @@
 
 Using architecture that equavalent to BiCAT, but on action expert (DP).
 
-#### BiCAT tokenizer
+#### BiCAT tokenizer (to learn bimanual coordination prior)
 - pre-train action expert on action only data, then fine-tune on normal data (mixture of video and action)
 	- split token only
-	- held plan
-	- two step denoise (left arm denoise to $\tau$, then right arm to $\tau$. optin )
+	- held plan (one arm can see another arm future plan)
+	- two step denoise (left arm denoise to $\tau$, then right arm to $\tau$. finally, two arm both denoise to 1)
 - add MLP after action expert that only absorb action data.
 
 
