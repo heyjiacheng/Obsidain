@@ -12,6 +12,15 @@
 # Log
 
 
+### 12.15
+
+![[446dddffbc44845c3fb91b35edca5bc0.jpg]]
+
+
+1. 
+
+
+
 delete distractor.
 
 
@@ -41,3 +50,7 @@ psi-0这个vla工作，我现在想要分别输出左右手臂的action chunk，
 我的方案可以概括为 **cross-arm RTC**：右手重规划时，把左手还没执行完的 chunk 当作已经固定的条件，在这个条件下生成右手的新 chunk。
 
 three points tracking? or joints?
+
+
+
+
