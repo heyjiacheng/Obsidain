@@ -14,8 +14,6 @@
 
 ### 12.15
 
-![[446dddffbc44845c3fb91b35edca5bc0.jpg]]
-
 
 Using architecture that equavalent to BiCAT, but on action expert (DP).
 
