@@ -12,6 +12,11 @@
 # Log
 
 
+### 12.30
+
+How to learn action-only prior.
+
+
 ### 12.15
 
 
