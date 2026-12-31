@@ -16,6 +16,7 @@
 
 How to learn action-only prior.
 
+use exact BiCAT architucture in flowmatching for joint denoising (two arm cross a)
 
 
 ### 12.15
