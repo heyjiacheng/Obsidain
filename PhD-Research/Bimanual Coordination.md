@@ -16,7 +16,9 @@
 
 How to learn action-only prior.
 
-use exact BiCAT architucture in flowmatching for joint denoising (two arm cross a)
+use exact BiCAT architucture in flowmatching for joint denoising (two arm cross attention).
+then cancel cross-attention for single arm denoise.
+The difference between them is coordination.
 
 
 ### 12.15
