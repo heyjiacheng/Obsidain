@@ -20,6 +20,10 @@ use exact BiCAT architucture in flowmatching for joint denoising (two arm cross 
 then cancel cross-attention for single arm denoise.
 The difference between them is coordination.
 
+方法 B — Explicit Coordination Guidance, 要不要有cross arm atention？
+
+预训练过程中，两个臂相互能不能看到？
+
 
 ### 12.15
 
