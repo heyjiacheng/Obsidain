@@ -24,6 +24,7 @@ In BiCAT tokenizer cross-attention, one arm can only see another arm previous ac
 
 In BiCAT tokenizer decoder, one arm can see all action of another arm in one action chunk.
 
+In BiCAT inference, right arm can see entire left arm action.
 
 
 Get a ablation table:
