@@ -16,7 +16,13 @@
 
 check if cross-attention in BiCAT really works for bimanual coordination.
 
+table 3 in BiCAT paper.
+
 how to apply this machenisim to flowmatching?
+
+In BiCAT tokenizer cross-attention, one arm can only see another arm previous action in one action chunk.
+
+In BiCAT tokenizer decoder, one arm can see all action of a
 
 Get a ablation table:
 
