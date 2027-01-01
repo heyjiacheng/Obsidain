@@ -18,7 +18,16 @@ check if cross-attention in BiCAT really works for bimanual coordination.
 
 how to apply this machenisim to flowmatching?
 
-Get a ablation table.
+Get a ablation table:
+
+```
+Implement and verify four SmolVLA ablations:
+
+A. Baseline: No action pretraining.
+B. Action PT: Concatenated arm tokens, implicit joint denoising.
+C. Action PT + Split Tokens: Independent denoising, no cross-arm attention.
+D. Action PT + Split Tokens + Explicit Joint Denoising: Enable cross-arm attention.
+```
 
 ### 12.30
 
