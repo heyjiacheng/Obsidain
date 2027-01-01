@@ -22,7 +22,9 @@ how to apply this machenisim to flowmatching?
 
 In BiCAT tokenizer cross-attention, one arm can only see another arm previous action in one action chunk.
 
-In BiCAT tokenizer decoder, one arm can see all action of a
+In BiCAT tokenizer decoder, one arm can see all action of another arm in one action chunk.
+
+
 
 Get a ablation table:
 
