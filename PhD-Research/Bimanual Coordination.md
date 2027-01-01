@@ -12,6 +12,14 @@
 # Log
 
 
+### 1.1
+
+check if cross-attention in BiCAT really works for bimanual coordination.
+
+how to apply this machenisim to flowmatching?
+
+Get a ablation table.
+
 ### 12.30
 
 How to learn action-only prior.
